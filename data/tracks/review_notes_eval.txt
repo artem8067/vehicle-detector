@@ -1,0 +1,3 @@
+"D:\my_job\test_ml_intersip\data\tracks\gallery_eval_01.jpg" - повністю 
+"D:\my_job\test_ml_intersip\data\tracks\gallery_eval_02.jpg" - нормально тільки 106 110 112 103
+"D:\my_job\test_ml_intersip\data\tracks\gallery_eval_03.jpg" - не нормально 77 50 95 13 108 109 46 87 2 75 

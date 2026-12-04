@@ -1,0 +1,12 @@
+﻿.venv/
+__pycache__/
+*.zip
+data/videos/
+data/frames/
+data/dataset/
+data/gt/*.mp4
+runs/*/train_batch*.jpg
+runs/*/val_batch*.jpg
+runs/*/labels.jpg
+runs/*/Box*_curve.png
+runs/*/confusion_matrix*.png

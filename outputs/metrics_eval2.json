@@ -1,0 +1,31 @@
+{
+  "clip": "eval2",
+  "conf": 0.43,
+  "duration_s": 18.9,
+  "bands": {
+    "0-200 m": {
+      "gt_boxes": 2202,
+      "tp": 1258,
+      "fp": 210,
+      "detection_rate": 0.571,
+      "precision": 0.857,
+      "fp_per_min": 666.9,
+      "mAP50": 0.774,
+      "tracks": 82,
+      "tracks_detected": 65,
+      "first_detection_median_s": 0.0
+    },
+    "200-400 m": {
+      "gt_boxes": 4465,
+      "tp": 1346,
+      "fp": 12,
+      "detection_rate": 0.301,
+      "precision": 0.991,
+      "fp_per_min": 38.1,
+      "mAP50": 0.58,
+      "tracks": 158,
+      "tracks_detected": 88,
+      "first_detection_median_s": 0.15
+    }
+  }
+}

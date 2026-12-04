@@ -1,0 +1,11 @@
+"D:\my_job\test_ml_intersip\data\tracks\gallery_eval2_01.jpg" - 2 3 102 105 106 124 125 127 134 136 158 161 170 171 179 174 182 288 193 194 200 203 207 208 217 218 243 246 270 285 286 289 292 293 
+"D:\my_job\test_ml_intersip\data\tracks\gallery_eval2_02.jpg" - повністю поганий
+"D:\my_job\test_ml_intersip\data\tracks\gallery_eval2_03.jpg" - нормальний тільки 620
+"D:\my_job\test_ml_intersip\data\tracks\gallery_eval2_04.jpg" - нормальний тільки 605  та 507 
+"D:\my_job\test_ml_intersip\data\tracks\gallery_eval2_05.jpg" - повністю поганий
+"D:\my_job\test_ml_intersip\data\tracks\gallery_eval2_06.jpg" - повністю поганий
+"D:\my_job\test_ml_intersip\data\tracks\gallery_eval2_07.jpg" - норм тільки  346 481 298 609 9 551 311 562 432 
+"D:\my_job\test_ml_intersip\data\tracks\gallery_eval2_08.jpg" - погані 156 539 214 
+"D:\my_job\test_ml_intersip\data\tracks\gallery_eval2_09.jpg" - погані 117 63 0 92 273 380 588 596 600 550 
+"D:\my_job\test_ml_intersip\data\tracks\gallery_eval2_10.jpg" - погані 597 299
+"D:\my_job\test_ml_intersip\data\tracks\gallery_eval2_11.jpg" - погані 187 58 64 
